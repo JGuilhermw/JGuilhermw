@@ -13,12 +13,15 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,python,html,css,git,github,vscode,visualstudio&perline=11" alt="Tecnologias" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 </p>
 
 <h3 align="left">🔥 Sequência de contribuições</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=JGuilhermw&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+  <img height="195" src="https://streak-stats.demolab.com?user=JGuilhermw&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+  <img height="195" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdm9qeXc4cHN0N2JndHRraDZqNDl0ZWdqd2FmbDFscGgydmcyaW40aCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wlG3JYUjWn1wrCXsbB/giphy.gif" alt="GIF" />
 </p>
 
 <h3 align="left">🚀 Projetos em destaque</h3>
