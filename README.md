@@ -4,7 +4,7 @@ Desenvolvedor de Caxias - MA, focado em **UI/UX** e desenvolvimento com **C# / .
 
 - 🎨 Líder de UI/UX do **Calme**, app de apoio à ansiedade social feito em .NET MAUI
 - 💼 Desenvolvendo o **TH Cobrança**, sistema de cobrança para PC e Android
-- 📚 Estudando Análise e Projeto Orientado a Objetos
+- 📚 Estudando Análise e Desenvolvimento de Sistema 
 
 ## 🛠️ Tecnologias
 
