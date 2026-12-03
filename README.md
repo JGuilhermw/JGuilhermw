@@ -14,9 +14,10 @@
 <img align="right" width="300" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdm9qeXc4cHN0N2JndHRraDZqNDl0ZWdqd2FmbDFscGgydmcyaW40aCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wlG3JYUjWn1wrCXsbB/giphy.gif" alt="GIF" />
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,python,html,css,git,github,vscode,visualstudio&perline=6" alt="Tecnologias" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,python,html" alt="C#, .NET, TypeScript, JavaScript, Python, HTML" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=css,git,github,vscode,visualstudio" alt="CSS, Git, GitHub, VS Code, Visual Studio" />
+  <img width="48" src="claude.svg" alt="Claude" title="Claude" />
 </p>
 
 <br clear="right"/>
